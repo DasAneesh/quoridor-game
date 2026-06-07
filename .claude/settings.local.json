@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "PowerShell($g = Get-Command gh -ErrorAction SilentlyContinue; if \\($g\\) { \"gh found at: $\\($g.Source\\)\"; gh auth status } else { \"gh NOT installed\" })",
+      "Bash(git config *)",
+      "Read(//c/Users/Aneesh/.config/gh/**)"
+    ]
+  }
+}
